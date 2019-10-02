@@ -1,1 +1,0 @@
-[Helper 1](https://github.com/KTUniversityProjects/UpLife/wiki/Helper-1)
